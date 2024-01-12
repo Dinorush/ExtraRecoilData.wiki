@@ -17,11 +17,11 @@ System that allows recoil to grow (or diminish) with every shot.
 
 System that allows defining pre-determined recoil patterns.
 
-* `RecoilPattern`: List - Default []. The direction of the recoil, with each element representing each sequential shot's recoil direction. Loops back to the start of the pattern once the end is reached.
+* `RecoilPattern`: List<float> - Default []. The direction of the recoil, with each element representing each sequential shot's recoil direction. Loops back to the start of the pattern once the end is reached.
   * Accepts 2D coordinates bounded by [-1, 1]. Each pair of numbers is interpreted as `(x, y)` where positive values are right for `x` and up for `y`. Values are normalized to a magnitude of 1. `(0, 0)` is interpreted as up.
   * Accepts Polar coordinates in degrees. Each number is interpreted as a separate angle. At least one value must not be in the range [-1, 1]. A value of 0 is up, with positive values going clockwise.
   * An empty list defaults to up.
-* `RecoilPatternFirst`: List - Default []. A recoil pattern used prior to `RecoilPattern` that does not loop once finished.
+* `RecoilPatternFirst`: List<float> - Default []. A recoil pattern used prior to `RecoilPattern` that does not loop once finished.
   * Uses the same rules as `RecoilPattern`.
   * Skipped if the list is empty.
   * Need not use the same coordinate type as `RecoilPattern`.
