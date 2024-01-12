@@ -21,16 +21,16 @@ System that allows defining pre-determined recoil patterns.
   * Accepts 2D coordinates bounded by [-1, 1]. Each pair of numbers is interpreted as `(x, y)` where positive values are right for `x` and up for `y`. Values are normalized to a magnitude of 1. `(0, 0)` is interpreted as up.
   * Accepts Polar coordinates in degrees. Each number is interpreted as a separate angle. At least one value must not be in the range [-1, 1]. A value of 0 is up, with positive values going clockwise.
   * An empty list defaults to up.
-* RecoilPatternFirst: List - Default []. A recoil pattern used prior to `RecoilPattern` that does not loop once finished.
+* `RecoilPatternFirst`: List - Default []. A recoil pattern used prior to `RecoilPattern` that does not loop once finished.
   * Uses the same rules as `RecoilPattern`.
   * Skipped if the list is empty.
   * Need not use the same coordinate type as `RecoilPattern`.
-* RecoilPatternAlign: Enum - Default `ALIGN`. Determines how the base game random recoil is adjusted by the recoil pattern.
+* `RecoilPatternAlign`: Enum - Default `ALIGN`. Determines how the base game random recoil is adjusted by the recoil pattern.
   * Accepted values: `ALIGN`, `ABSOLUTE`
   * `ALIGN`: Random recoil is rotated to the recoil pattern direction.
   * `ABSOLUTE`: Random recoil is unaffected.
-* RecoilPatternPower: MinMax - Default {"Min": 0, "Max": 0}. Random power of additional recoil in the direction of the recoil pattern.
-* RecoilPatternResetDelay: Float - Default 0.016. The length of time in seconds before the recoil patterns reset to their initial states.
+* `RecoilPatternPower`: MinMax - Default {"Min": 0, "Max": 0}. Random power of additional recoil in the direction of the recoil pattern.
+* `RecoilPatternResetDelay`: Float - Default 0.016. The length of time in seconds before the recoil patterns reset to their initial states.
 
 ## Template
 
