@@ -24,7 +24,7 @@ System that allows defining pre-determined recoil patterns.
 * `RecoilPatternFirst`: List\<Float\> - Default []. A recoil pattern used prior to `RecoilPattern` that does not loop once finished.
   * Uses the same rules as `RecoilPattern`.
   * Skipped if the list is empty.
-  * Can use a different coordinate type as `RecoilPattern`.
+  * Can use a different coordinate type than `RecoilPattern`.
 * `RecoilPatternAlign`: Enum - Default `ALIGN`. Determines how the base game random recoil is adjusted by the recoil pattern.
   * Accepted values: `ALIGN`, `ABSOLUTE`
   * `ALIGN`: Random recoil is rotated to the recoil pattern direction.
