@@ -36,26 +36,29 @@ System that allows defining pre-determined recoil patterns.
 
 ```
 {
-  RecoilScaleCap: 10.0,
-  RecoilScaleDecay: 20.0,
-  RecoilScaleDecayDelay: 0.2,
-  RecoilScaleGrowth: 1.0,
-  RecoilScaleMin: 0.8,
-  RecoilScaleMax: 2.5,
+  "RecoilID": 19,
+  "Name": "Machine Pistol"
 
-  RecoilPattern: [           // Fires in a circle, starting up and turning clockwise
+  "RecoilScaleCap": 10.0,
+  "RecoilScaleDecay": 20.0,
+  "RecoilScaleDecayDelay": 0.2,
+  "RecoilScaleGrowth": 1.0,
+  "RecoilScaleMin": 0.8,
+  "RecoilScaleMax": 2.5,
+
+  "RecoilPattern": [           // Fires in a circle, starting up and turning clockwise
     0, 45, 90, 135, 180,
     225, 270, 315
   ],
-  RecoilPatternFirst: [      // Goes up, left-up, right-up, left-down, right-down
+  "RecoilPatternFirst": [      // Goes up, left-up, right-up, left-down, right-down
     0, 1, -1, 1, 1, 1,
     -1, -1, 1, -1
   ],
-  RecoilPatternAlign: "ABSOLUTE",
-  RecoilPatternPower: {
+  "RecoilPatternAlign": "ABSOLUTE",
+  "RecoilPatternPower": {
     "Min": 0.5,
     "Max": 0.75
   },
-  RecoilPatternResetDelay: 0.3
+  "RecoilPatternResetDelay": 0.3
 }
 ```
