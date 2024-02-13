@@ -1,5 +1,7 @@
 ExtraRecoilData adds 2 main features: Recoil Scaling and Recoil Patterns. These are added via custom jsons located under `[GameDataPath]/Custom/ExtraRecoilData/`. Each file contain lists of custom recoil datablocks, each of which includes `RecoilID`, the recoil datablock it is tied to, `Name`, purely for readability, and any of the fields for Recoil Scaling and Recoil Patterns.
 
+**Note**: Custom files can be edited without restarting the game (uses live edit). However, to apply changes, you must change the weapon in the slot and then back (similar to hot reloading datablock changes).
+
 ## Recoil Scaling
 
 System that allows recoil to grow (or diminish) with every shot.
