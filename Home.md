@@ -4,17 +4,18 @@ ExtraRecoilData adds 2 main features: Recoil Scaling and Recoil Patterns. These 
 
 ## Recoil Scaling
 
-System that allows recoil to grow (or diminish) with every shot.
+System that allows recoil to grow (or diminish) with every shot. Every shot accumulates 1 growth, which is used to determines the current recoil scale.
 
 * `RecoilScaleCap`: Float - Default 1. The amount of total growth required to reach the maximum recoil modifier, `RecoilScaleMax`.
-* `RecoilScaleGrowth`: Float - Default 0. The amount of growth accumulated from a single shot.
+* `RecoilScaleThreshold`: Float - Default 0. The amount of total growth required to begin scaling from `RecoilScaleMin` to `RecoilScaleMax`.
 * `RecoilScaleDecay`: Float - Default 1. The amount of growth removed per second when not firing.
 * `RecoilScaleDecayDelay`: Float - Default 0.016. The length of time in seconds before growth begins decaying.
   * Delay is relative to when the gun can be fired, not from when the last shot was fired. This does not include charge up delay.
-* `RecoilScaleMin`: Float - Default 1. The minimum recoil modifier, reached when growth is 0.
-* `RecoilScaleMax`: Float - Default 1. The maximum recoil modifier, reached when growth is at `RecoilScaleCap`.
-  * The recoil modifier scales linearly between these.
-  * Applies multiplicatively to both recoil pattern power and random recoil power.
+* `RecoilScaleMin`: Float - Default 1. The minimum random recoil modifier, reached when growth is at or below `RecoilScaleThreshold`.
+* `RecoilScaleMax`: Float - Default 1. The maximum random recoil modifier, reached when growth is at `RecoilScaleCap`.
+* `RecoilPatternScaleMin`: Float - Default 1. Identical to `RecoilScaleMin`, but applies to recoil pattern power instead of random recoil.
+* `RecoilPatternScaleMax`: Float - Default 1. Identical to `RecoilScaleMax`, but applies to recoil pattern power instead of random recoil.
+  * The recoil modifiers scale linearly between Min and Max values.
 
 ## Recoil Pattern
 
