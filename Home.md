@@ -1,4 +1,4 @@
-ExtraRecoilData adds 2 main features: Recoil Scaling and Recoil Patterns. These are added via custom jsons located under `[GameDataPath]/Custom/ExtraRecoilData/`. Each file contain lists of custom recoil datablocks, each of which includes `RecoilID`, the recoil datablock it is tied to, `Name`, purely for readability, and any of the fields for Recoil Scaling and Recoil Patterns.
+ExtraRecoilData adds 2 main features: Recoil Scaling and Recoil Patterns. These are added via custom jsons located under `[GameDataPath]/Custom/ExtraRecoilData/`. Each file contain lists of custom recoil datablocks, each of which includes `ArchetypeID`, the archetype datablock it is tied to, `Name`, purely for readability, and any of the fields for Recoil Scaling and Recoil Patterns.
 
 **Note**: Custom files can be edited without restarting the game (uses live edit). However, to apply changes, you must change the weapon in the slot and then back (similar to hot reloading datablock changes).
 
@@ -43,15 +43,17 @@ System that allows defining pre-determined recoil patterns.
 
 ```
 {
-  "RecoilID": 19,
+  "ArchetypeID": 19,
   "Name": "Machine Pistol"
 
-  "RecoilScaleCap": 10.0,
+  "RecoilScaleCap": 10,
+  "RecoilScaleThreshold": 5,
   "RecoilScaleDecay": 20.0,    // It takes 0.5s time + 0.2s delay + 0.05s shot delay = 0.75s for the scale to fully reset
   "RecoilScaleDecayDelay": 0.2,
-  "RecoilScaleGrowth": 1.0,
-  "RecoilScaleMin": 0.8,
-  "RecoilScaleMax": 2.5,       // Recoil increases significantly over time, capping out after 10 shots
+  "RecoilScaleMin": 0.8,       // Recoil is lower for the first 5 shots
+  "RecoilScaleMax": 2.5,       // Recoil increases significantly after 5 shots, capping out after 10 shots (5 more after threshold)
+  "RecoilPatternScaleMin": 1,  // The recoil pattern power never changes
+  "RecoilPatternScaleMax": 1,
 
   "RecoilPatternFirst": [      // Goes up, left-up, right-up, left-down, right-down
     0, 1, 
