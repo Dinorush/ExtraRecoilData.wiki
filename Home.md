@@ -39,6 +39,10 @@ System that allows defining pre-determined recoil patterns.
 * `RecoilPatternResetDelay`: Float - Default 0.016. The length of time in seconds before the recoil patterns reset to their initial states.
   * Delay is relative to when the gun can be fired, not from when the last shot was fired. This does not include charge up delay.
 
+## Misc
+
+* `RecoilDelayStartOnFire`: Boolean - Default `false`. Causes delays to begin from shot fired rather than the next possible fire time.
+
 ## Template
 
 ```
@@ -71,6 +75,8 @@ System that allows defining pre-determined recoil patterns.
     "Min": 0.5,
     "Max": 0.75
   },
-  "RecoilPatternResetDelay": 0.3
+  "RecoilPatternResetDelay": 0.3,
+
+  "RecoilDelayStartOnFire": false
 }
 ```
